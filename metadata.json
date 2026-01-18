@@ -1,0 +1,7 @@
+{
+  "name": "Ascent Adventure - Rafting & Outdoor Pangalengan",
+  "description": "Professional landing page for Ascent Adventure, providing rafting, outbound, and outdoor activities in Pangalengan, Bandung.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
